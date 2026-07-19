@@ -11,6 +11,10 @@ DIPT is the set of software tools used for simulating and implementing IP in dee
 - [Deepspace Quiche](https://github.com/deepspaceip/deepspace-quiche): A fork of the Quiche QUIC stack, modified by adding a noop congestion controller. Tested successfully against Quinn over deep space scenarios.
 - [Deepspace Swift Network Evolution (Apple QUIC implementation)](https://github.com/deepspaceip/dipt-swift-network-evolution): A fork of Apple's Swift Network Evolution QUIC stack, modified by exposing initial_rtt and initial_mtu APIs and fixing a network receiving bug. Tested successfully against Quinn and Quiche over deep space scenarios.
 
+## Deep Space IP Simulations
+
+- [QUIC in Deepspace Simulations](https://github.com/deepspaceip/deepspace-ip-simulations): Simulations of QUIC in various deepspace scenarios, such as Moon, Mars, cruising spacecraft, with or without intermittence (aka orbiters), measuring/setting various QUIC configuration parameters under various conditions, including packet loss, bandwidth, ... These used the [DIPT QUIC Workbench](https://github.com/deepspaceip/dipt-quic-workbench) simulator.
+
 ## Contact 
 - [info@deepspaceip.net](https://datatracker.ietf.org/group/tiptop/about/)
 - discord channel: send email to get an invite
