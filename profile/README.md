@@ -8,6 +8,10 @@ DIPT is the set of software tools used for simulating and implementing IP in dee
 - [DIPT SCHC Implementation](https://github.com/deepspaceip/dipt-schc-tap): An implementation of the [Static Context Header Compression(SCHC](https://datatracker.ietf.org/group/schc/about/) protocol to use on deep space links
 - [DIPT HTTP Implementation](https://github.com/deepspaceip/dipt-http): An HTTP client and server implementation over deep space profiled QUIC
 - [DIPT Netconf Proxy over QUIC Implementation](https://github.com/deepspaceip/dipt-netconf-over-quic-proxy): an implementation of a netconf proxy over QUIC enabling netconf over deep space links
+
+## Deep Space Profiled Forks
+Forks of existing protocol implementations, modified with deep space profiles and tested over deep space scenarios:
+
 - [Deepspace Quiche](https://github.com/deepspaceip/deepspace-quiche): A fork of the Quiche QUIC stack, modified by adding a noop congestion controller. Tested successfully against Quinn over deep space scenarios.
 - [Deepspace Swift Network Evolution (Apple QUIC implementation)](https://github.com/deepspaceip/dipt-swift-network-evolution): A fork of Apple's Swift Network Evolution QUIC stack, modified by exposing initial_rtt and initial_mtu APIs and fixing a network receiving bug. Tested successfully against Quinn and Quiche over deep space scenarios.
 - [Deepspace Net-SNMP](https://github.com/deepspaceip/net-snmp): A fork of the Net-SNMP implementation of the SNMP network management protocol, modified to make the SNMPv3 USM timeliness window (fixed at 150 seconds by RFC 3414, which structurally rejects every authenticated message once the round-trip time exceeds it) a runtime configuration option (`--usmTimeWindow` on all client tools, `[snmp] usmTimeWindow` in snmpd.conf). Tested successfully over an emulated Earth-Mars link (8-minute RTT).
