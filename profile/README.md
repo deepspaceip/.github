@@ -20,6 +20,9 @@ Forks of existing protocol implementations, modified with deep space profiles an
 
 - [QUIC in Deepspace Simulations](https://github.com/deepspaceip/deepspace-ip-simulations): Simulations of QUIC in various deepspace scenarios, such as Moon, Mars, cruising spacecraft, with or without intermittence (aka orbiters), measuring/setting various QUIC configuration parameters under various conditions, including packet loss, bandwidth, ... These used the [DIPT QUIC Workbench](https://github.com/deepspaceip/dipt-quic-workbench) simulator.
 
+## Deep Space Readiness of some QUIC Stacks
+A [list of some QUIC stacks](https://github.com/deepspaceip/dipt-quic-stacks-for-deep-space) that we have used or investigated for Deep Space readiness. 
+
 ## Contact 
 - [info@deepspaceip.net](https://datatracker.ietf.org/group/tiptop/about/)
 - discord channel: send email to get an invite
