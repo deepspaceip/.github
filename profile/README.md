@@ -14,7 +14,6 @@ Forks of existing protocol implementations, modified with deep space profiles an
 
 - [Deepspace Quiche](https://github.com/deepspaceip/deepspace-quiche): A fork of the Quiche QUIC stack, modified by adding a noop congestion controller. Tested successfully against Quinn over deep space scenarios.
 - [Deepspace Swift Network Evolution (Apple QUIC implementation)](https://github.com/deepspaceip/dipt-swift-network-evolution): A fork of Apple's Swift Network Evolution QUIC stack, modified by exposing initial_rtt and initial_mtu APIs and fixing a network receiving bug. Tested successfully against Quinn and Quiche over deep space scenarios.
-- [Deepspace HAProxy](https://github.com/deepspaceip/dipt-haproxy): A fork of HAProxy, which includes a QUIC stack, modified to expose the initial-rtt parameter.
 - [Deepspace Net-SNMP](https://github.com/deepspaceip/net-snmp): A fork of the Net-SNMP implementation of the SNMP network management protocol, modified to make the SNMPv3 USM timeliness window (fixed at 150 seconds by RFC 3414, which structurally rejects every authenticated message once the round-trip time exceeds it) a runtime configuration option (`--usmTimeWindow` on all client tools, `[snmp] usmTimeWindow` in snmpd.conf). Tested successfully over an emulated Earth-Mars link (8-minute RTT).
 
 ## Deep Space IP Simulations
