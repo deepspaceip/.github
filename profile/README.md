@@ -1,5 +1,5 @@
 # Internet Protocol Suite for Deep Space Networking
-This set of repositories contains various tools, simulation results and references about the use of the Internet Protocol suite for deep space networking. See more information at: [https://deepspaceip.github.io](https://datatracker.ietf.org/group/tiptop/about/).
+This set of repositories contains various tools, simulation results and references about the use of the Internet Protocol suite for deep space networking. See more information at: [https://deepspaceip.github.io](https://deepspaceip.github.io) (not updated since a while) and [IETF TIPTOP working group](https://datatracker.ietf.org/group/tiptop/about/).
 
 ## Deep Space IP Toolkit(DIPT)
 DIPT is the set of software tools used for simulating and implementing IP in deep space. It consists of:
