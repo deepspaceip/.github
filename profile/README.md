@@ -6,7 +6,7 @@ DIPT is the set of software tools used for simulating and implementing IP in dee
 
 - [DIPT IP packet buffering/store and forward](https://github.com/deepspaceip/dipt-ip-store-forward): an IP forwarder implementation that stores packet when the destination route is not available, because of intermittence for example, instead of dropping the packet.
 - [DIPT QUIC Workbench](https://github.com/deepspaceip/dipt-quic-workbench): a simulator of networks and links events using a profiled QUIC for deep space
-- [DIPT SCHC Implementation](https://github.com/deepspaceip/dipt-schc-tap): An implementation of the [Static Context Header Compression(SCHC](https://datatracker.ietf.org/group/schc/about/) protocol to use on deep space links
+- [DIPT SCHC Implementation](https://github.com/deepspaceip/dipt-schc-tap): An implementation of the [Static Context Header Compression(SCHC)](https://datatracker.ietf.org/group/schc/about/) protocol to use on deep space links
 - [DIPT HTTP Implementation](https://github.com/deepspaceip/dipt-http): An HTTP client and server implementation over deep space profiled QUIC
 - [DIPT Netconf Proxy over QUIC Implementation](https://github.com/deepspaceip/dipt-netconf-over-quic-proxy): an implementation of a netconf proxy over QUIC enabling netconf over deep space links
 
