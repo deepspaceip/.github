@@ -4,11 +4,11 @@ This set of repositories contains various tools, simulation results and referenc
 ## Deep Space IP Toolkit(DIPT)
 DIPT is the set of software tools used for simulating and implementing IP in deep space. It consists of:
 
-- [DIPT IP packet buffering/store and forward](https://github.com/deepspaceip/dipt-ip-store-forward): an IP forwarder implementation that stores packet when the destination route is not available, because of intermittence for example, instead of dropping the packet.
+- [DIPT IP packet buffering/store and forward](https://github.com/deepspaceip/dipt-ip-store-forward): an IP forwarder implementation that stores packet when the destination route is not available, because of intermittence for example, instead of dropping the packet. This implements section 4.1 of [draft-ietf-tiptop-ip-architecture](https://datatracker.ietf.org/doc/draft-ietf-tiptop-ip-architecture/).
 - [DIPT QUIC Workbench](https://github.com/deepspaceip/dipt-quic-workbench): a simulator of networks and links events using a profiled QUIC for deep space
 - [DIPT SCHC Implementation](https://github.com/deepspaceip/dipt-schc-tap): An implementation of the [Static Context Header Compression(SCHC)](https://datatracker.ietf.org/group/schc/about/) protocol to use on deep space links
-- [DIPT HTTP Implementation](https://github.com/deepspaceip/dipt-http): An HTTP client and server implementation over deep space profiled QUIC
-- [DIPT Netconf Proxy over QUIC Implementation](https://github.com/deepspaceip/dipt-netconf-over-quic-proxy): an implementation of a netconf proxy over QUIC enabling netconf over deep space links
+- [DIPT HTTP Implementation](https://github.com/deepspaceip/dipt-http): An HTTP client and server implementation, using two different QUIC stacks (Quinn and Quiche) over deep space profiled QUIC
+- [DIPT Netconf Proxy over QUIC Implementation](https://github.com/deepspaceip/dipt-netconf-over-quic-proxy): an implementation of a netconf proxy over QUIC enabling netconf over deep space links. This implements [draft-ietf-netconf-over-quic](https://datatracker.ietf.org/doc/draft-ietf-netconf-over-quic/).
 
 ## Deep Space Profiled Forks
 Forks of existing protocol implementations, modified with deep space profiles and tested over deep space scenarios:
